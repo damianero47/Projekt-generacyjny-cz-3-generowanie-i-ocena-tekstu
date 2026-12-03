@@ -25,6 +25,7 @@ Sprawdzenie, jak tekst startowy, temperatura oraz filtry top-k i top-p wpływaj�
 - **Dekodowanie:** 150 nowych znaków, ziarna losowania **0, 1, 2** (te same w każdej próbie z losowaniem), greedy raz na początek. Konfiguracje: greedy; próbkowanie bez filtra dla T = 0,3; 0,8; 1,0; 1,5 i własnej **T = 2,0**; top-k (k = 5, T = 1,0); top-p (p = 0,9, T = 1,0). Razem 66 próbek.
 - **Wskaźniki pomocnicze** (wspierają ocenę czytelnika): odsetek słów kontynuacji występujących w korpusie treningowym (pisownia) oraz odsetek unikalnych słów (niski = powtórzenia).
 
+## LINK DO GITHUBA https://github.com/damianero47/Projekt-generacyjny-cz-3-generowanie-i-ocena-tekstu/tree/main
 ## 3. Wyniki
 
 ### 3.1. Wpływ ustawień dekodowania (średnia z trzech początków i ziaren)
