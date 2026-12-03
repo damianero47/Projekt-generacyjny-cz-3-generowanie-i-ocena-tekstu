@@ -1,8 +1,9 @@
-# Sprawozdanie laboratoryjne
-
 **Przedmiot:** Uczenie głębokie w systemach rozpoznawania i przetwarzania mowy
+
 **Zajęcia nr / temat:** 8 — Projekt generacyjny, część 3: generowanie i ocena tekstu
+
 **Autor / grupa:** Damian Skorupa / GL03
+
 **Data:** 03.12.2026
 
 ## 1. Cel ćwiczenia
